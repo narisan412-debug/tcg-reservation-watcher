@@ -1,6 +1,6 @@
 {
   "version": "4.5",
-  "checkedAt": "2026-11-30T08:11:13.765823+00:00",
+  "checkedAt": "2026-11-30T21:30:24.598017+00:00",
   "source": "Yahoo!ショッピング商品検索API",
   "description": "設定上限以下かつ商品一致の参考価格。売切れは区別して記録。価格超過は除外。通知判定は従来どおり。",
   "byTarget": {
@@ -61,11 +61,28 @@
     "GD07": {
       "label": "ガンダムカード GD07 Blazing Fist",
       "maxPrice": 6000,
-      "listingCount": 0,
+      "listingCount": 2,
       "availableCount": 0,
-      "minListedPrice": null,
+      "minListedPrice": 250,
       "minAvailablePrice": null,
-      "listings": [],
+      "listings": [
+        {
+          "code": "mediaworld-plus_13922557000",
+          "name": "『予約』{TCG} ガンダムカードゲーム ブースターパック Blazing Fist(ブレイジング フィスト)【GD07】 バンダイ(20270130)",
+          "price": 250,
+          "url": "https://store.shopping.yahoo.co.jp/mediaworld-plus/13922557000.html",
+          "availableFlag": false,
+          "availabilityLabel": "API在庫なし"
+        },
+        {
+          "code": "media-world_13922557000",
+          "name": "『予約』{TCG} ガンダムカードゲーム ブースターパック Blazing Fist(ブレイジング フィスト)【GD07】 バンダイ(20270130)",
+          "price": 250,
+          "url": "https://store.shopping.yahoo.co.jp/media-world/13922557000.html",
+          "availableFlag": false,
+          "availabilityLabel": "API在庫なし"
+        }
+      ],
       "mixedProducts": false
     },
     "onepiece": {

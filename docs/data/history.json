@@ -7550,6 +7550,31 @@
           "accepted": 0
         }
       }
+    },
+    {
+      "checkedAt": "2026-11-30T21:30:24.598017+00:00",
+      "apiHits": 65,
+      "accepted": 0,
+      "newCount": 0,
+      "notifiedCount": 0,
+      "byTarget": {
+        "UA62BT": {
+          "apiHits": 11,
+          "accepted": 0
+        },
+        "UA62ST": {
+          "apiHits": 12,
+          "accepted": 0
+        },
+        "GD07": {
+          "apiHits": 12,
+          "accepted": 0
+        },
+        "onepiece": {
+          "apiHits": 30,
+          "accepted": 0
+        }
+      }
     }
   ]
 }
