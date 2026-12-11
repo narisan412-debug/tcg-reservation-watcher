@@ -1,14 +1,14 @@
 {
   "version": "3.7",
-  "checkedAt": "2026-12-10T08:30:33.682220+00:00",
+  "checkedAt": "2026-12-11T01:59:23.097267+00:00",
   "source": "Yahoo!ショッピング商品検索API",
   "items": [],
   "newCount": 0,
   "notifiedCount": 0,
   "errors": [],
   "diagnostics": {
-    "apiHits": 67,
-    "priceExcluded": 53,
+    "apiHits": 68,
+    "priceExcluded": 54,
     "invalidUrl": 0,
     "nameExcluded": 5,
     "unavailableExcluded": 0,
@@ -37,10 +37,10 @@
       "queries": 2
     },
     "GD07": {
-      "apiHits": 14,
+      "apiHits": 15,
       "accepted": 0,
       "rejected": {
-        "priceExcluded": 11,
+        "priceExcluded": 12,
         "nameExcluded": 1,
         "outOfStockExcluded": 2
       },
