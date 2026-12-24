@@ -1,6 +1,6 @@
 {
   "version": "3.7",
-  "checkedAt": "2026-12-23T22:40:57.508248+00:00",
+  "checkedAt": "2026-12-24T02:56:41.120709+00:00",
   "source": "Yahoo!ショッピング商品検索API",
   "items": [
     {
@@ -11,7 +11,7 @@
       "maxPrice": 5280,
       "shop": "Yahoo!ショッピング",
       "url": "https://store.shopping.yahoo.co.jp/digitamin/yt215686.html",
-      "detectedAt": "2026-12-23T22:40:57.508248+00:00",
+      "detectedAt": "2026-12-24T02:56:41.120709+00:00",
       "kind": "商品候補",
       "reservationHint": true,
       "status": "予約受付中（API在庫あり）（購入可否は販売ページで最終確認）",
