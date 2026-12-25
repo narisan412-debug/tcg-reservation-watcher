@@ -1,38 +1,21 @@
 {
   "version": "3.7",
-  "checkedAt": "2026-12-25T02:30:02.189607+00:00",
+  "checkedAt": "2026-12-25T09:26:27.945426+00:00",
   "source": "Yahoo!ショッピング商品検索API",
-  "items": [
-    {
-      "key": "909d2217c3a3ff7f845cc4d7",
-      "target": "ワンピースカード 新弾",
-      "name": "バンダイ にふぉるめーしょん 『ワンピース』 大海賊シールウエハースLOG.17 食玩 (1BOX) 【4月予約】",
-      "price": 2800,
-      "maxPrice": 5280,
-      "shop": "Yahoo!ショッピング",
-      "url": "https://store.shopping.yahoo.co.jp/digitamin/yt215686.html",
-      "detectedAt": "2026-12-25T02:30:02.189607+00:00",
-      "kind": "商品候補",
-      "reservationHint": true,
-      "status": "予約受付中（API在庫あり）（購入可否は販売ページで最終確認）",
-      "notificationReason": "新規予約候補"
-    }
-  ],
-  "newCount": 1,
+  "items": [],
+  "newCount": 0,
   "notifiedCount": 0,
-  "errors": [
-    "通知失敗: 'latin-1' codec can't encode characters in position 11-16: ordinal not in range(256)"
-  ],
+  "errors": [],
   "diagnostics": {
     "apiHits": 69,
     "priceExcluded": 53,
     "invalidUrl": 0,
-    "nameExcluded": 6,
+    "nameExcluded": 7,
     "unavailableExcluded": 0,
     "outOfStockExcluded": 9,
     "unknownStockExcluded": 0,
     "duplicateExcluded": 0,
-    "accepted": 1
+    "accepted": 0
   },
   "byTarget": {
     "UA62BT": {
@@ -57,17 +40,17 @@
       "apiHits": 16,
       "accepted": 0,
       "rejected": {
-        "priceExcluded": 13,
-        "nameExcluded": 1,
+        "priceExcluded": 12,
+        "nameExcluded": 2,
         "outOfStockExcluded": 2
       },
       "queries": 1
     },
     "onepiece": {
       "apiHits": 30,
-      "accepted": 1,
+      "accepted": 0,
       "rejected": {
-        "priceExcluded": 24,
+        "priceExcluded": 25,
         "nameExcluded": 5
       },
       "queries": 1

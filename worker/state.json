@@ -8,13 +8,6 @@
     "e492e2e92025d948d75115d4",
     "e92c281549fdb476376a746c"
   ],
-  "availableLastRun": [
-    "909d2217c3a3ff7f845cc4d7"
-  ],
-  "statusLastRun": {
-    "909d2217c3a3ff7f845cc4d7": {
-      "status": "reservation",
-      "targetId": "onepiece"
-    }
-  }
+  "availableLastRun": [],
+  "statusLastRun": {}
 }
